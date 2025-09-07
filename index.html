@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            background: #98abb5;
+           background: linear-gradient(90deg, rgba(152, 171, 181, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+           display: flex;
+           justify-content: center;
+           align-items: center;
+        }
+        .card{
+            width: 300px;
+            height: 500px;
+            background-color: white;
+            border-radius: 20px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .card img{
+            width: 100%;
+            height: 40%;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+        .textbox{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 45px;
+            width: 75%;
+            text-align: center;
+            margin: 25px;
+        }
+        #amountBox{
+            width: 80%;
+            height: 10%;
+            background-color: rgb(23, 70, 111);
+            border-radius: 10px;
+            row-gap: 45px;
+            margin: 15px;
+        }
+        #paymentButton{
+            height: 9%;
+            width: 80%;
+            margin :20px;
+            box-shadow:rgba(17, 17, 26, 0.1) 0px 0px 16px;
+        }
+        .canclebox{
+            text-decoration: none;
+            color: #aec9d8;
+            font-weight: bold;
+            font-size: large;
+        }
+        </style>
+</head>
+<body>
+     <div class="container">
+
+        <div class="card">
+            <img
+            src="image1.png"
+            />
+            <div class="textBox">
+            <h2>
+                ORDER SUMMARY
+            </h2>
+            <p> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cupiditate ratione commodi, voluptas harum veritatis ea?</p>
+        </div>
+
+        <div id="amountBox">
+        </div>
+        
+        <button id="paymentButton">
+            Proceed to payment..
+        </button>
+        <div class="canclebox">
+            <a href="#"> Cancle ORDER</a>
+        </div>
+        </div>
+
+     </div>
+</body>
+</html>
